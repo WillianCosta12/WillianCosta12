@@ -11,8 +11,6 @@ The bulk of what I ship looks like this:
 - **Web products** — Next.js + Supabase, end to end. Auth, schema, frontend, deploy.
 - **AI** — assistants, RAG, agents. Less interested in demos, more interested in stuff that holds up after the first 50 messages.
 
-Right now I'm building **Jarvis**, a personal AI assistant that ties together email, calendar, tasks, finance, health and study. Stack: Next.js 15 + Supabase + Groq (Llama 3.3 70B). Pre-v1 and still rough around the edges, but it's the project I keep coming back to.
-
 ## Stack
 
 What I actually use day to day:
