@@ -32,6 +32,7 @@ What I actually use day to day:
 LinkedIn — [willian-costa](https://www.linkedin.com/in/williancosta-dev/)  
 Email — willacosta873@gmail.com  
 Portfolio - [wcosta.dev](https://williancosta.vercel.app/)
+
 Natal, Brazil · UTC−3
 
 Open to remote work and freelance.
